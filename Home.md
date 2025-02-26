@@ -66,7 +66,13 @@ graph LR
 
 ## Installation & Setup
 
-### Prerequisites
+There's a split between UI and the epicarc command line tooling
+
+### Running UI
+
+Documentation stored [here](https://github.com/Epicarc/documentation/wiki/UI)
+
+### Running Command Line tooling
 
 - **Docker:** Ensure Docker is installed and running.
 - **Python 3.8+** (if using Python for the MVP prototype)
